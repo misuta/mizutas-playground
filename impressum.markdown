@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Impressum
+description: "Impressum for Mizuta's Playground: legal notice under § 5 DDG with the publisher's contact details for this blog on Bitcoin, sound money and sovereignty."
 permalink: /impressum/
 ---
 

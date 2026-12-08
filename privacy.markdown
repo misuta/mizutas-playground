@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Privacy Policy
+description: "Privacy policy of Mizuta's Playground: what data this Bitcoin essay blog collects, the optional analytics cookies you can refuse, and your rights under GDPR."
 permalink: /privacy/
 ---
 

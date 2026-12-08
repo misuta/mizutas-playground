@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About This Blog
+description: "About Mizuta's Playground: essays on Bitcoin through the Austrian School of Economics, on sovereignty, sound money and the economics of trust-minimization."
 permalink: /about/
 ---
 
